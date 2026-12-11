@@ -1,0 +1,6 @@
+{
+  "name": "VaultLedger",
+  "description": "Offline personal money tracker, savings goal planner, financial & margin calculator suite, and all-currency converter.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
